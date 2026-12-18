@@ -1,0 +1,16 @@
+{
+  "name": "sahihsign",
+  "version": "2.0.0",
+  "description": "Tanda tangan digital dokumen dengan SHA-256 dan ECDSA P-256 (proyek kriptografi).",
+  "type": "module",
+  "license": "MIT",
+  "private": true,
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node src/server/index.js",
+    "test": "node --test \"test/**/*.test.js\"",
+    "e2e": "node e2e/scenarios.mjs"
+  }
+}

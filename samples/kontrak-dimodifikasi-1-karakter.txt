@@ -1,0 +1,8 @@
+SURAT PERJANJIAN KERJA SAMA
+Nomor: 017/PKS/XII/2026
+
+Pada hari ini, Kamis tanggal 10 Desember 2026, Pihak Pertama (Alice) dan Pihak Kedua (Bob)
+sepakat bahwa Pihak Pertama akan membayar biaya jasa sebesar Rp90.000.000
+(sepuluh juta rupiah) paling lambat 31 Desember 2026.
+
+Ditandatangani secara digital menggunakan SHA-256 + ECDSA P-256.

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SahihSign · Tanda Tangan Digital ECDSA</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/app.css">
+  <script type="module" src="js/main.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="logo" aria-hidden="true">✓</span>
+      <span>SahihSign</span>
+    </div>
+    <nav class="tabs" role="tablist" aria-label="Menu utama">
+      <button role="tab" data-tab="keys" aria-selected="true">Kunci</button>
+      <button role="tab" data-tab="sign">Tandatangani</button>
+      <button role="tab" data-tab="verify">Verifikasi</button>
+      <button role="tab" data-tab="inspect">Inspeksi</button>
+      <button role="tab" data-tab="directory">Direktori</button>
+    </nav>
+  </header>
+
+  <main class="content">
+    <section id="view-keys" class="view" data-view="keys"></section>
+    <section id="view-sign" class="view" data-view="sign" hidden></section>
+    <section id="view-verify" class="view" data-view="verify" hidden></section>
+    <section id="view-inspect" class="view" data-view="inspect" hidden></section>
+    <section id="view-directory" class="view" data-view="directory" hidden></section>
+  </main>
+
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+</body>
+</html>

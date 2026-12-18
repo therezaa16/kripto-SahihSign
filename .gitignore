@@ -1,0 +1,6 @@
+node_modules/
+data/*.json
+*.tmp
+# JANGAN pernah commit kunci privat
+*private-key*
+*.key
